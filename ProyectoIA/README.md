@@ -38,9 +38,10 @@ ProyectoIA/
 
 ## Instrucciones para Ejecución Local
 
-### 1. Clonar o acceder a la carpeta del proyecto
+### 1. Clonar el repositorio y acceder a la carpeta del proyecto
 ```bash
-cd c:\Users\W11\Documents\IA\ProyectoIA
+git clone https://github.com/Luxaroth963/ProyectoIA.git
+cd ProyectoIA/ProyectoIA
 ```
 
 ### 2. Instalar dependencias
